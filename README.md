@@ -5,7 +5,7 @@
 People struggle with distractions, forget important tasks, and find it hard to manage their time.
 
 # Solution
-NeuroSync X is a futuristic pocket-sized gadget from the 22nd century. It uses advanced AI and holographic technology to make everyday life easier and smarter.
+NeuroSync X is a futuristic pocket-sized gadget from the 22nd century. It uses advanced AI and holographic technology to make everyday life easier and smarter.It can also learn your daily habits and adapt its features to give you a personalised experience every day
 
 # Key features
 - 🧠 **MindSync:** Understands your needs and gives smart suggestions.
